@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>شهادة النجمة — عرض الإحداثيات</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: linear-gradient(180deg,#071229 0%, #041226 100%);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      min-height: 100vh;
+    }
+    .card {
+      background: rgba(14,35,64,0.85);
+      border-radius: 16px;
+      overflow: hidden;
+      max-width: 1000px;
+      width: 100%;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      backdrop-filter: blur(8px);
+    }
+    .info {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    h1 {
+      color: #d0b768;
+      font-size: 28px;
+      margin-bottom: 8px;
+    }
+    .coords {
+      background: rgba(255,255,255,0.05);
+      padding: 8px;
+      border-radius: 8px;
+      font-size: 14px;
+      margin-top: 12px;
+    }
+    .note {
+      color: #9fb0c6;
+      margin-top: 8px;
+    }
+    .cover {
+      background: url('certificate.jpg') center/cover no-repeat;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .overlay-image {
+      position: relative;
+      z-index: 1;
+      max-width: 80%;
+      border-radius: 12px;
+      border: 3px solid rgba(255,255,255,0.15);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+      transform: rotate(-2deg);
+      transition: transform 0.3s ease;
+    }
+    .overlay-image:hover {
+      transform: rotate(0deg) scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="info">
+      <h1>Walaa Nasser Abu Dais</h1>
+      <div class="coords">Right Ascension 19h 28m 42.04s · Declination +18° 47' 55.1"</div>
+      <div class="note">in honor of your birthday • August 15, 2005</div>
+    </div>
+    <div class="cover">
+      <img class="overlay-image" src="cover.png" alt="Portrait" />
+    </div>
+  </div>
+</body>
+</html>
